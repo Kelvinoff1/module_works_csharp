@@ -1,0 +1,14 @@
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/bin/Debug/net9.0/ExerciseOne
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/bin/Debug/net9.0/ExerciseOne.deps.json
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/bin/Debug/net9.0/ExerciseOne.runtimeconfig.json
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/bin/Debug/net9.0/ExerciseOne.dll
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/bin/Debug/net9.0/ExerciseOne.pdb
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.GeneratedMSBuildEditorConfig.editorconfig
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.AssemblyInfoInputs.cache
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.AssemblyInfo.cs
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.csproj.CoreCompileInputs.cache
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.dll
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/refint/ExerciseOne.dll
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.pdb
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ExerciseOne.genruntimeconfig.cache
+/Users/artemponomarenko/RiderProjects/ExerciseOne/ExerciseOne/obj/Debug/net9.0/ref/ExerciseOne.dll

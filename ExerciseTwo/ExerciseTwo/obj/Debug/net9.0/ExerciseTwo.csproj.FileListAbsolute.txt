@@ -1,0 +1,14 @@
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/bin/Debug/net9.0/ExerciseTwo
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/bin/Debug/net9.0/ExerciseTwo.deps.json
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/bin/Debug/net9.0/ExerciseTwo.runtimeconfig.json
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/bin/Debug/net9.0/ExerciseTwo.dll
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/bin/Debug/net9.0/ExerciseTwo.pdb
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.AssemblyInfoInputs.cache
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.AssemblyInfo.cs
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.csproj.CoreCompileInputs.cache
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.dll
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/refint/ExerciseTwo.dll
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.pdb
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ExerciseTwo.genruntimeconfig.cache
+/Users/artemponomarenko/RiderProjects/ExerciseTwo/ExerciseTwo/obj/Debug/net9.0/ref/ExerciseTwo.dll
